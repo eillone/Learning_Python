@@ -18,6 +18,10 @@ def main():
 
         back_img = pygame.image.load("flowers_files/flower_bottom.png")
         front_img = pygame.image.load("flowers_files/flower_bouquet_front.png")
+        orange_flower = pygame.image.load("flowers_files/flowers_orange.png")
+        pink_daisy = pygame.image.load("flowers_files/flowers_pink_daisy.png")
+        white_red = pygame.image.load("flowers_files/flowers_white_with_red.png")
+
 
         running = True
         while running:
@@ -28,6 +32,10 @@ def main():
 
             screen.fill(BG_TAN)
             screen.blit(back_img, (58,66))
+            screen.blit(pygame.transform.scale_by(orange_flower, 1.2), (180,95))
+            screen.blit(pink_daisy, (220,140))
+
+            screen.blit(pygame.transform.rotate(pygame.transform.scale_by(white_red,1.1), -45), (225,135))
             screen.blit(front_img, (58,66))     #flowers will go under this when added? need to figure out how to layer :)
 
             pygame.display.flip()
